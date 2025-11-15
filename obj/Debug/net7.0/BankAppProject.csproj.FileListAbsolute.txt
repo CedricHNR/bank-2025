@@ -1,0 +1,14 @@
+C:\VS\BankAppProject\bin\Debug\net7.0\BankAppProject.exe
+C:\VS\BankAppProject\bin\Debug\net7.0\BankAppProject.deps.json
+C:\VS\BankAppProject\bin\Debug\net7.0\BankAppProject.runtimeconfig.json
+C:\VS\BankAppProject\bin\Debug\net7.0\BankAppProject.dll
+C:\VS\BankAppProject\bin\Debug\net7.0\BankAppProject.pdb
+C:\VS\BankAppProject\obj\Debug\net7.0\BankAppProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\VS\BankAppProject\obj\Debug\net7.0\BankAppProject.AssemblyInfoInputs.cache
+C:\VS\BankAppProject\obj\Debug\net7.0\BankAppProject.AssemblyInfo.cs
+C:\VS\BankAppProject\obj\Debug\net7.0\BankAppProject.csproj.CoreCompileInputs.cache
+C:\VS\BankAppProject\obj\Debug\net7.0\BankAppProject.dll
+C:\VS\BankAppProject\obj\Debug\net7.0\refint\BankAppProject.dll
+C:\VS\BankAppProject\obj\Debug\net7.0\BankAppProject.pdb
+C:\VS\BankAppProject\obj\Debug\net7.0\BankAppProject.genruntimeconfig.cache
+C:\VS\BankAppProject\obj\Debug\net7.0\ref\BankAppProject.dll
